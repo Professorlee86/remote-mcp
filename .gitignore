@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+remote_win/dist/
+remote_win/build/
+remote_win/*.spec
+remote_win/*.log
+remote_win/*.exe
+remote_win/wintun.dll
+
+local_mac/easytier-core
+local_mac/easytier-cli

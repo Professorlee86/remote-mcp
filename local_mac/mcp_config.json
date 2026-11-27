@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "switch-console": {
+      "url": "http://10.126.126.2:8765/mcp",
+      "headers": {
+        "Authorization": "Bearer CHANGE_ME_MCP_TOKEN"
+      }
+    }
+  }
+}
